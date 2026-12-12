@@ -1,0 +1,41 @@
+.values-section {
+    border-top: 1px solid var(--line);
+    padding-top: 55px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.values-grid article {
+    border-left: 1px solid #a78bfa66;
+    padding-left: 20px;
+}
+
+.values-grid article > span {
+    font-size: 10px;
+    color: #b9a4ff;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+}
+
+.values-grid h3 {
+    font: 700 17px Manrope;
+    margin: 17px 0 8px;
+}
+
+.values-grid p {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .feature-grid,
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,32 @@
+.button-light {
+background: #f5f0ff;
+  color: #1b1228;
+}
+
+.button {
+display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 21px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  border: 0;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.button:hover {
+transform: translateY(-3px);
+  box-shadow: 0 12px 35px #8b5cf644;
+}
+
+.button-primary {
+color: #140d20;
+  background: linear-gradient(110deg, #c4b5fd, #e879f9);
+}
+
+.nav-cta span,
+.button span {
+margin-left: 12px;
+}

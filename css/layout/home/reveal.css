@@ -1,0 +1,35 @@
+.cta-section {
+padding-bottom: 100px;
+}
+
+.cta-inner {
+position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: 75px 25px;
+  background: linear-gradient(115deg, #211934, #181322 65%, #25172b);
+  border: 1px solid #a78bfa35;
+  border-radius: 18px;
+}
+
+.cta-decoration {
+position: absolute;
+  font-size: 200px;
+  color: #c4b5fd0b;
+  right: 7%;
+  top: 10px;
+}
+
+.cta-inner h2 {
+font-size: 48px;
+}
+
+.cta-inner > p {
+margin: 0 auto 25px;
+}
+
+@media (max-width: 600px) {
+.cta-inner {
+padding: 60px 20px;
+}
+}

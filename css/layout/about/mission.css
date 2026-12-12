@@ -1,0 +1,101 @@
+.mission-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    padding: 25px 0 100px;
+}
+
+.mission-art {
+    height: 350px;
+    border: 1px solid #a78bfa35;
+    border-radius: 15px;
+    background: radial-gradient(
+            circle at 50% 48%,
+            #58378c 0,
+            #221a32 34%,
+            #12121b 72%
+    );
+    display: grid;
+    place-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.mission-orb {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 90px;
+    color: #e9d5ff;
+    background: radial-gradient(circle at 35% 30%, #d8b4fe, #8b5cf6 55%, #542a80);
+    box-shadow: 0 0 100px #a78bfa80;
+}
+
+.mission-caption {
+    position: absolute;
+    bottom: 22px;
+    letter-spacing: 3px;
+    font-size: 9px;
+    color: #c4b5fd;
+}
+
+.mission-copy h2,
+.contact-aside h2 {
+    font: 800 34px/1.2 Manrope;
+    letter-spacing: -1.5px;
+    margin: 20px 0;
+}
+
+.mission-copy p,
+.contact-aside > p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+}
+
+.mission-copy .text-link {
+    display: inline-block;
+    margin-top: 18px;
+}
+
+
+
+@media (max-width: 800px) {
+    .mission-layout,
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 800px) {
+    .mission-art {
+        max-width: 500px;
+    }
+}
+
+
+
+@media (max-width: 600px) {
+    .mission-layout {
+        padding-bottom: 65px;
+    }
+}
+
+@media (max-width: 600px) {
+    .mission-art {
+        height: 280px;
+    }
+}
+
+@media (max-width: 600px) {
+    .mission-copy h2,
+    .contact-aside h2 {
+        font-size: 29px;
+    }
+}

@@ -1,0 +1,21 @@
+.logo {
+    font-family: Manrope, sans-serif;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-mark {
+    width: 31px;
+    height: 31px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #a78bfa, #d946ef);
+    color: #100b1c;
+    font-size: 17px;
+    text-transform: uppercase;
+}
