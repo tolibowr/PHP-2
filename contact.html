@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Оставьте отзыв или предложение команде FocusFlow.">
+  <title>Обратная связь — FocusFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header container"><a class="logo" href="index.html"><span class="logo-mark">F</span> focusflow</a><button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button><nav class="nav"><a href="index.html">Главная</a><a href="about.html">О проекте</a><a class="active" href="contact.html">Обратная связь</a><a class="nav-cta" href="contact.html">Связаться с нами <span>↗</span></a></nav></header>
+  <main class="container inner-page contact-page">
+    <section class="page-hero reveal"><div class="eyebrow"><span class="pulse"></span> ДАВАЙТЕ ОБЩАТЬСЯ</div><h1>Твоё мнение<br><span>имеет значение.</span></h1><p>Есть идея, вопрос или предложение? Расскажи нам. Именно обратная связь помогает проекту становиться лучше.</p></section>
+    <section class="contact-layout">
+      <aside class="contact-aside reveal"><div class="eyebrow">ОСТАВАЙСЯ НА СВЯЗИ</div><h2>Каждое сообщение — это возможность стать лучше.</h2><p>Мы открыты к предложениям, вопросам и конструктивной критике.</p><div class="contact-detail"><span class="detail-icon">✉</span><div><small>EMAIL</small><b>hello@focusflow.example</b></div></div><div class="contact-detail"><span class="detail-icon">↗</span><div><small>ОТВЕТ</small><b>Обычно в течение 1–2 дней</b></div></div><div class="aside-note">✳ &nbsp; Создаём продуктивность вместе.</div></aside>
+      <form class="contact-form reveal" id="feedback-form"><label for="name">Твоё имя</label><input id="name" name="name" type="text" placeholder="Как к тебе обращаться?" required><label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@example.com" required><label for="topic">Тема сообщения</label><select id="topic" name="topic"><option>Отзыв о проекте</option><option>Предложение</option><option>Вопрос</option><option>Другое</option></select><label for="message">Сообщение</label><textarea id="message" name="message" rows="5" placeholder="Расскажи, что думаешь..." required></textarea><button class="button button-primary submit-button" type="submit">Отправить сообщение <span>↗</span></button><p class="form-note" id="form-note">Форма демонстрационная: для получения сообщений подключи backend или сервис обработки форм.</p></form>
+    </section>
+  </main>
+  <footer class="site-footer container"><a class="logo" href="index.html"><span class="logo-mark">F</span> focusflow</a><span>© 2026 FocusFlow. Создано для осознанной продуктивности.</span><div><a href="about.html">О проекте</a><a href="contact.html">Контакты</a></div></footer><script src="script.js"></script>
+</body></html>
